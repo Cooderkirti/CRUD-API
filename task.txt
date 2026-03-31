@@ -1,0 +1,24 @@
+rest api- json 
+
+get/users- Html document render  -done
+get/api/users- list all users   -done
+get/api/users/1- get user with id 1  -done
+get/api/users/2-get user with id 2   -done
+
+
+hume id dynamically chaiye hum jo bhi number dale whi aaje - Dynamic path parameters 
+GET/api/users/:id  - colon lgane se id ke aage wo dynamic ban gyi
+
+post/api/users- create new user
+
+patch/api/users/1- edit the user with id-1
+
+delete/api/users/1- delete the user with id 1
+
+
+https://github.com/hoppscotch/hoppscotch/discussions/2051
+
+for mongodb
+Schema- define the structure
+schema- model
+using model we do crud operati0n
